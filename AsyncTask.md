@@ -13,7 +13,7 @@ for such scenarios, Android has provided us API which is called as AsyncTask.
 ## Explanation -
 # doInBackgrond - 
 Android runs long running task in doInBackground, android runs doInBackground in Separate Thread.<br>
-Android Itself creates the separate thread<br>
+Android Itself creates the separate thread for doInBackground.<br>
 # PreExecute - <br>
 It is initialised before doInBackground<br>
 Anything initialisation is to be done before performing any task in the background is to be done in PreExecute.<br>

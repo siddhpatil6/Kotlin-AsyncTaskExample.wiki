@@ -4,6 +4,7 @@ Updating UI from the separate thread is the most encountered scenario.
 for such scenarios, Android has provided us API which is called as AsyncTask.
 
 
+
 ## AsyncTask Have four methods -
 1. PreExecute
 1. DoInBackground (must override)
